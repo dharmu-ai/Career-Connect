@@ -1,0 +1,29 @@
+<%@ Page Title="Manage Materials" Language="C#" MasterPageFile="~/WebPages/Center/Center.Master" AutoEventWireup="true" CodeBehind="ManageMaterials.aspx.cs" Inherits="Career_Connect.WebPages.Center.ManageMaterials" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server"></asp:Content>
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+    <div class="glass-card">
+        <h2>My Uploaded Materials</h2>
+        <asp:GridView ID="gvMaterials" runat="server" CssClass="grid-view" AutoGenerateColumns="False" DataKeyNames="MaterialID" OnRowDeleting="gvMaterials_RowDeleting">
+            <Columns>
+                <asp:BoundField DataField="MaterialID" HeaderText="ID" />
+                <asp:BoundField DataField="Title" HeaderText="Title" />
+                <asp:BoundField DataField="Description" HeaderText="Description" />
+                <asp:TemplateField HeaderText="File">
+                    <ItemTemplate>
+                        <a href='../DownloadMaterial.aspx?id=<%# Eval("MaterialID") %>' class="action-icon" style="color:#10b981;">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </ItemTemplate>
+                </asp:TemplateField>
+                <asp:BoundField DataField="UploadDate" HeaderText="Uploaded On" DataFormatString="{0:d}" />
+                <asp:TemplateField HeaderText="Actions">
+                    <ItemTemplate>
+                        <asp:LinkButton ID="lnkDelete" runat="server" CommandName="Delete" Text="Delete" ForeColor="#ef4444" OnClientClick="return confirm('Delete this material?');"></asp:LinkButton>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+        </asp:GridView>
+    </div>
+</asp:Content>

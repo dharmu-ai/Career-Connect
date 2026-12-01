@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Colors -->
+    <color name="black">#212121</color>
+    <color name="white">#FFFFFF</color>
+    <color name="off_white">#F8F8F8</color>
+    <color name="light_grey">#E0E0E0</color>
+    <color name="dark_grey">#757575</color>
+    <color name="accent_black">#000000</color>
+
+    <!-- Luxury Minimalist Palette -->
+    <color name="bg_main">#F5F5F5</color>
+    <color name="text_header">#212121</color>
+    <color name="text_body">#424242</color>
+    <color name="input_surface">#EEEEEE</color>
+    
+    <!-- Material Design mappings -->
+    <color name="primary">#212121</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="secondary">#000000</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#212121</color>
+</resources>

@@ -1,0 +1,164 @@
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\ApplicationInsights.config
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\csc.exe
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\System.Collections.Immutable.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\System.Reflection.Metadata.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\vbc.exe
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe.config
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Career Connect.dll.config
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Career Connect.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Career Connect.pdb
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.Agent.Intercept.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.Web.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Newtonsoft.Json.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\System.Net.Http.Formatting.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\System.Web.Http.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\System.Web.Http.WebHost.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.Web.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\Newtonsoft.Json.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\System.Net.Http.Formatting.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\System.Web.Http.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\bin\System.Web.Http.WebHost.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\obj\Debug\Career Connect.csprojResolveAssemblyReference.cache
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\obj\Debug\Career Connect.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Career Connect\Career Connect\obj\Debug\Career Connect.pdb
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\ApplicationInsights.config
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\csc.exe
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\System.Collections.Immutable.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\System.Reflection.Metadata.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\vbc.exe
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe.config
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.dll.config
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.pdb
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Agent.Intercept.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Web.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Newtonsoft.Json.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\System.Net.Http.Formatting.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.WebHost.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Web.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\Newtonsoft.Json.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\System.Net.Http.Formatting.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.WebHost.xml
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.csprojResolveAssemblyReference.cache
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.dll
+D:\2025-26 Projects\Projects\SJVP\Android\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.pdb
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\ApplicationInsights.config
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\csc.exe
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\System.Collections.Immutable.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\System.Reflection.Metadata.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\vbc.exe
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe.config
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.dll.config
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.pdb
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Agent.Intercept.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Web.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Newtonsoft.Json.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\System.Net.Http.Formatting.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.WebHost.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Web.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\Newtonsoft.Json.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\System.Net.Http.Formatting.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.WebHost.xml
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.csprojResolveAssemblyReference.cache
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.dll
+D:\Career Connect\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.pdb
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\ApplicationInsights.config
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\csc.exe
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\System.Collections.Immutable.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\System.Reflection.Metadata.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\vbc.exe
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\roslyn\VBCSCompiler.exe.config
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.dll.config
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Career Connect.pdb
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Agent.Intercept.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Web.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Newtonsoft.Json.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\System.Net.Http.Formatting.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.WebHost.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.DependencyCollector.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.Web.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.AI.WindowsServer.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.ApplicationInsights.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\Newtonsoft.Json.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\System.Net.Http.Formatting.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\bin\System.Web.Http.WebHost.xml
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.csprojResolveAssemblyReference.cache
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.dll
+E:\CC_Backup2\CC_backup\Career Connect\Web\Career Connect\Career Connect\obj\Debug\Career Connect.pdb

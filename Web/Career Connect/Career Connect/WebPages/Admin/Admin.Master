@@ -1,0 +1,32 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="Career_Connect.WebPages.Admin.AdminMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <title>Admin Dashboard - Career Connect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="../../CSS/Style.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <nav class="nav-bar">
+            <div class="logo">ADMIN PANEL</div>
+            <div class="nav-links">
+                <a href="Dashboard.aspx" style="color:white; text-decoration:none; margin-left:20px;">Dashboard</a>
+                <a href="Categories.aspx" style="color:white; text-decoration:none; margin-left:20px;">Categories</a>
+                <a href="ManageOrganizations.aspx" style="color:white; text-decoration:none; margin-left:20px;">Organizations</a>
+                <a href="ManageCenters.aspx" style="color:white; text-decoration:none; margin-left:20px;">Centers</a>
+                <a href="ViewJobs.aspx" style="color:white; text-decoration:none; margin-left:20px;">Jobs</a>
+                <a href="ViewStudyMaterials.aspx" style="color:white; text-decoration:none; margin-left:20px;">Study Materials</a>
+                <a href="../Logout.aspx" style="color:var(--accent); text-decoration:none; margin-left:20px;">Logout</a>
+            </div>
+        </nav>
+        
+        <div class="container animate-fade-in" style="padding: 2rem 5%;">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
